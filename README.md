@@ -102,6 +102,3 @@ The gene ID and species name are read from the `pub_gene_id` and `organism_name`
 
 If you use OrthoDB data, please cite OrthoDB (Kuznetsov et al., *Nucleic Acids Res.*) and, if applicable, Orthograph (Petersen et al., *BMC Bioinformatics*, 2017). Check the respective websites for the current recommended references.
 
-## License
-
-MIT
